@@ -1,0 +1,77 @@
+{
+  "episodeUrl": "https://example.com/series/naruto-shippuden-hindi-dub/",
+  "timestamp": "2025-11-11T10:36:54.895Z",
+  "totalServers": 10,
+  "servers": [
+    {
+      "serverNumber": 1,
+      "serverUrl": "https://example.com/series/naruto-shippuden-hindi-dub/#options-0",
+      "status": "no_trid",
+      "trembedUrls": [],
+      "videoSources": []
+    },
+    {
+      "serverNumber": 2,
+      "serverUrl": "https://example.com/series/naruto-shippuden-hindi-dub/#options-1",
+      "status": "no_trid",
+      "trembedUrls": [],
+      "videoSources": []
+    },
+    {
+      "serverNumber": 3,
+      "serverUrl": "https://example.com/series/naruto-shippuden-hindi-dub/#options-2",
+      "status": "no_trid",
+      "trembedUrls": [],
+      "videoSources": []
+    },
+    {
+      "serverNumber": 4,
+      "serverUrl": "https://example.com/series/naruto-shippuden-hindi-dub/#options-3",
+      "status": "no_trid",
+      "trembedUrls": [],
+      "videoSources": []
+    },
+    {
+      "serverNumber": 5,
+      "serverUrl": "https://example.com/series/naruto-shippuden-hindi-dub/#options-4",
+      "status": "no_trid",
+      "trembedUrls": [],
+      "videoSources": []
+    },
+    {
+      "serverNumber": 6,
+      "serverUrl": "https://example.com/series/naruto-shippuden-hindi-dub/#options-5",
+      "status": "no_trid",
+      "trembedUrls": [],
+      "videoSources": []
+    },
+    {
+      "serverNumber": 7,
+      "serverUrl": "https://example.com/series/naruto-shippuden-hindi-dub/#options-6",
+      "status": "no_trid",
+      "trembedUrls": [],
+      "videoSources": []
+    },
+    {
+      "serverNumber": 8,
+      "serverUrl": "https://example.com/series/naruto-shippuden-hindi-dub/#options-7",
+      "status": "no_trid",
+      "trembedUrls": [],
+      "videoSources": []
+    },
+    {
+      "serverNumber": 9,
+      "serverUrl": "https://example.com/series/naruto-shippuden-hindi-dub/#options-8",
+      "status": "no_trid",
+      "trembedUrls": [],
+      "videoSources": []
+    },
+    {
+      "serverNumber": 10,
+      "serverUrl": "https://example.com/series/naruto-shippuden-hindi-dub/#options-9",
+      "status": "no_trid",
+      "trembedUrls": [],
+      "videoSources": []
+    }
+  ]
+}

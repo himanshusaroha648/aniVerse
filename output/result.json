@@ -1,0 +1,1783 @@
+{
+  "success": [
+    {
+      "type": "movie",
+      "url": "https://example.com/movies/100-wolf/",
+      "title": "100% Wolf",
+      "description": "Watch 100% Wolf online for free in HD online. Available in Hindi, Tamil, Telugu & More dubbed versions. Stream or Download now! Freddy Lupin, heir",
+      "release_year": 2020,
+      "genres": [
+        "Animation",
+        "Animation & Cartoon",
+        "Family",
+        "Fantasy"
+      ],
+      "thumbnail": "https://image.tmdb.org/t/p/w185/2VrvxK4yxNCU6KVgo5TADJeBEQu.jpg",
+      "tmdb_id": null,
+      "tvdb_id": null,
+      "languages": [],
+      "movie_poster": "https://image.tmdb.org/t/p/w185/2VrvxK4yxNCU6KVgo5TADJeBEQu.jpg",
+      "iframe_embeds": [
+        "https://vidstreaming.xyz/v/YZLS1a31cRXL/",
+        "https://filemoon.to/e/szmgf2lcjw6v/_Toonhub4u__100__Wolf__40_2020_41__Multi_Audio_480p.mp4",
+        "https://streamsb.net/e/1sfyxvi1xuzt.html",
+        "https://filepress.lol/video/6382f2d525b16f943f6667bb"
+      ]
+    },
+    {
+      "type": "series",
+      "url": "https://example.com/series/beyblade-burst/",
+      "title": "Beyblade Burst",
+      "description": "Watch Beyblade Burst online for free in HD online. Available in Hindi, Tamil, Telugu & More dubbed versions. Stream or Download now! After training",
+      "release_year": 2016,
+      "genres": [
+        "Action & Adventure",
+        "Adventure",
+        "Animation",
+        "Ongoing"
+      ],
+      "thumbnail": "https://image.tmdb.org/t/p/w185/fG7BHxDlntPyB57UuNo9sXmAmLV.jpg",
+      "tmdb_id": null,
+      "tvdb_id": null,
+      "languages": [],
+      "total_seasons": 3,
+      "seasons": [
+        {
+          "season_number": 1,
+          "season_poster": null,
+          "episodes": [],
+          "error": "Season AJAX failed after 3 attempts: Season response empty"
+        },
+        {
+          "season_number": 2,
+          "season_poster": null,
+          "episodes": [],
+          "error": "Season AJAX failed after 3 attempts: Season response empty"
+        },
+        {
+          "season_number": 3,
+          "season_poster": null,
+          "episodes": [],
+          "error": "Season AJAX failed after 3 attempts: Season response empty"
+        }
+      ]
+    },
+    {
+      "type": "series",
+      "url": "https://example.com/series/black-butler/",
+      "title": "Black Butler",
+      "description": "Watch Black Butler online for free in HD online. Available in Hindi, Tamil, Telugu & More dubbed versions. Stream or Download now! In Victorian",
+      "release_year": 2008,
+      "genres": [
+        "Animation",
+        "Anime Series",
+        "Comedy",
+        "Crunchyroll",
+        "Drama",
+        "Mystery",
+        "Sci-Fi & Fantasy"
+      ],
+      "thumbnail": "https://image.tmdb.org/t/p/w185/ePO8exmHfAoym8DUe2hjbUoEzgm.jpg",
+      "tmdb_id": null,
+      "tvdb_id": null,
+      "languages": [],
+      "total_seasons": 2,
+      "seasons": [
+        {
+          "season_number": 1,
+          "season_poster": null,
+          "episodes": [],
+          "error": "Season AJAX failed after 3 attempts: Season response empty"
+        },
+        {
+          "season_number": 2,
+          "season_poster": null,
+          "episodes": [],
+          "error": "Season AJAX failed after 3 attempts: Season response empty"
+        }
+      ]
+    },
+    {
+      "type": "series",
+      "url": "https://example.com/series/bleach-dub/",
+      "title": "Bleach Dub",
+      "description": "Watch Bleach Dub online for free in HD online. Available in Hindi, Tamil, Telugu & More dubbed versions. Stream or Download now! Bleach:",
+      "release_year": 2004,
+      "genres": [
+        "Action & Adventure",
+        "Animation",
+        "Anime Series",
+        "English",
+        "Hindi",
+        "Japaneses",
+        "JIO CINEMA",
+        "Sci-Fi & Fantasy"
+      ],
+      "thumbnail": "https://image.tmdb.org/t/p/w185/vdWSv1yyqQLz9POkbUyKEmAkJOM.jpg",
+      "tmdb_id": null,
+      "tvdb_id": null,
+      "languages": [],
+      "total_seasons": 1,
+      "seasons": [
+        {
+          "season_number": 1,
+          "season_poster": null,
+          "episodes": [],
+          "error": "Season AJAX failed after 3 attempts: Season response empty"
+        }
+      ]
+    },
+    {
+      "type": "series",
+      "url": "https://example.com/series/bubu-chacha/",
+      "title": "BuBu ChaCha",
+      "description": "Watch BuBu ChaCha online for free in HD online. Available in Hindi, Tamil, Telugu & More dubbed versions. Stream or Download now! Randy and ChaCha",
+      "release_year": 1999,
+      "genres": [
+        "Animation"
+      ],
+      "thumbnail": "https://image.tmdb.org/t/p/w185/fUU72WS8irv4JWAdujNmu7LP1jz.jpg",
+      "tmdb_id": null,
+      "tvdb_id": null,
+      "languages": [],
+      "total_seasons": 1,
+      "seasons": [
+        {
+          "season_number": 1,
+          "season_poster": null,
+          "episodes": [],
+          "error": "Season AJAX failed after 3 attempts: Season response empty"
+        }
+      ]
+    },
+    {
+      "type": "series",
+      "url": "https://example.com/series/bucchigiri/",
+      "title": "BUCCHIGIRI?!",
+      "description": "Watch BUCCHIGIRI?! online for free in HD online. Available in Hindi, Tamil, Telugu & More dubbed versions. Stream or Download now! Arajin",
+      "release_year": 2024,
+      "genres": [
+        "Action & Adventure",
+        "Animation",
+        "Anime Series",
+        "Comedy",
+        "Crunchyroll",
+        "Sci-Fi & Fantasy"
+      ],
+      "thumbnail": "https://image.tmdb.org/t/p/w185/bhtkmLdMleHtGTq267VqhePgp5S.jpg",
+      "tmdb_id": null,
+      "tvdb_id": null,
+      "languages": [],
+      "total_seasons": 1,
+      "seasons": [
+        {
+          "season_number": 1,
+          "season_poster": "https://image.tmdb.org/t/p/w185/pE1zPEUsc6N1XhhNRoJkGJdEbxI.jpg",
+          "episodes": [
+            {
+              "episode_number": 1,
+              "episode_title": "Episode 1",
+              "episode_card_thumbnail": "https://image.tmdb.org/t/p/w185/pE1zPEUsc6N1XhhNRoJkGJdEbxI.jpg",
+              "episode_page_url": "https://example.com/episode/bucchigiri-1x1/",
+              "episode_main_poster": "https://image.tmdb.org/t/p/w185/bhtkmLdMleHtGTq267VqhePgp5S.jpg",
+              "iframe_embeds": [
+                {
+                  "option": 1,
+                  "url": "https://vidstreaming.xyz/v/NpUEeaARRn5c/"
+                },
+                {
+                  "option": 2,
+                  "url": "https://rubystm.com/e/au5ui7yed99l.html"
+                },
+                {
+                  "option": 3,
+                  "url": "https://vidmoly.me/w/dq3bpo9xsbsg"
+                },
+                {
+                  "option": 4,
+                  "url": "https://short.icu/-ykwPqJ5S"
+                },
+                {
+                  "option": 5,
+                  "url": "https://gdmirrorbot.nl/embed/okqscvo"
+                },
+                {
+                  "option": 6,
+                  "url": "https://gdmirrorbot.nl/embed/boa9ruv"
+                },
+                {
+                  "option": 7,
+                  "url": "https://gdmirrorbot.nl/embed/elm9ts2"
+                },
+                {
+                  "option": 8,
+                  "url": "https://animeworld.site/embed/226905/1-1"
+                },
+                {
+                  "option": null,
+                  "url": "https://play.zephyrflick.top/video/53e3a7161e428b65688f14b84d61c610"
+                }
+              ]
+            },
+            {
+              "episode_number": 2,
+              "episode_title": "Episode 2",
+              "episode_card_thumbnail": "https://image.tmdb.org/t/p/w185/6Hcmpg8g1azlbaK3FGMHpqIY3ho.jpg",
+              "episode_page_url": "https://example.com/episode/bucchigiri-1x2/",
+              "episode_main_poster": "https://image.tmdb.org/t/p/w185/bhtkmLdMleHtGTq267VqhePgp5S.jpg",
+              "iframe_embeds": [
+                {
+                  "option": 1,
+                  "url": "https://vidstreaming.xyz/v/YgBYajHoKu3v/"
+                },
+                {
+                  "option": 2,
+                  "url": "https://rubystm.com/e/vqm9xmdjc1qe.html"
+                },
+                {
+                  "option": 3,
+                  "url": "https://vidmoly.net/embed-9zupvkc9dzjw.html"
+                },
+                {
+                  "option": 4,
+                  "url": "https://short.icu/-WL-kwN6k"
+                },
+                {
+                  "option": 5,
+                  "url": "https://gdmirrorbot.nl/embed/jn4nj2p"
+                },
+                {
+                  "option": 6,
+                  "url": "https://gdmirrorbot.nl/embed/n47wf98"
+                },
+                {
+                  "option": 7,
+                  "url": "https://gdmirrorbot.nl/embed/hrlk05j"
+                },
+                {
+                  "option": 8,
+                  "url": "https://animeworld.site/embed/226905/1-2"
+                },
+                {
+                  "option": null,
+                  "url": "https://play.zephyrflick.top/video/e555ebe0ce426f7f9b2bef0706315e0c"
+                }
+              ]
+            },
+            {
+              "episode_number": 3,
+              "episode_title": "Episode 3",
+              "episode_card_thumbnail": "https://image.tmdb.org/t/p/w185/5qAO51ogDxKG8mtxsbHmnBx33H3.jpg",
+              "episode_page_url": "https://example.com/episode/bucchigiri-1x3/",
+              "episode_main_poster": "https://image.tmdb.org/t/p/w185/bhtkmLdMleHtGTq267VqhePgp5S.jpg",
+              "iframe_embeds": [
+                {
+                  "option": 1,
+                  "url": "https://vidstreaming.xyz/v/0cQCQoXtN9r1/"
+                },
+                {
+                  "option": 2,
+                  "url": "https://rubystm.com/e/wz8zm0pjwb49.html"
+                },
+                {
+                  "option": 3,
+                  "url": "https://vidmoly.me/embed-o9pvts561l60.html"
+                },
+                {
+                  "option": 4,
+                  "url": "https://short.icu/qHCVRlOp0"
+                },
+                {
+                  "option": 5,
+                  "url": "https://gdmirrorbot.nl/embed/ott7nrq"
+                },
+                {
+                  "option": 6,
+                  "url": "https://gdmirrorbot.nl/embed/fk8swab"
+                },
+                {
+                  "option": 7,
+                  "url": "https://gdmirrorbot.nl/embed/kwtdn63"
+                },
+                {
+                  "option": 8,
+                  "url": "https://animeworld.site/embed/226905/1-3"
+                },
+                {
+                  "option": null,
+                  "url": "https://play.zephyrflick.top/video/10a5ab2db37feedfdeaab192ead4ac0e"
+                }
+              ]
+            },
+            {
+              "episode_number": 4,
+              "episode_title": "Episode 4",
+              "episode_card_thumbnail": "https://image.tmdb.org/t/p/w185/8DFWAtxJqOz0MgNaIJCHyiVQdvb.jpg",
+              "episode_page_url": "https://example.com/episode/bucchigiri-1x4/",
+              "episode_main_poster": "https://image.tmdb.org/t/p/w185/bhtkmLdMleHtGTq267VqhePgp5S.jpg",
+              "iframe_embeds": [
+                {
+                  "option": 1,
+                  "url": "https://vidstreaming.xyz/v/zZ1yZnBQOpGO/"
+                },
+                {
+                  "option": 2,
+                  "url": "https://rubystm.com/e/6ufoi0qi2o55.html"
+                },
+                {
+                  "option": 3,
+                  "url": "https://short.icu/cLPZ9JBQI"
+                },
+                {
+                  "option": 4,
+                  "url": "https://gdmirrorbot.nl/embed/ot9npvb"
+                },
+                {
+                  "option": 5,
+                  "url": "https://gdmirrorbot.nl/embed/jclyve2"
+                },
+                {
+                  "option": 6,
+                  "url": "https://gdmirrorbot.nl/embed/knrrqig"
+                },
+                {
+                  "option": 7,
+                  "url": "https://animeworld.site/embed/226905/1-4"
+                },
+                {
+                  "option": null,
+                  "url": "https://play.zephyrflick.top/video/c06d06da9666a219db15cf575aff2824"
+                }
+              ]
+            },
+            {
+              "episode_number": 5,
+              "episode_title": "Episode 5",
+              "episode_card_thumbnail": "https://image.tmdb.org/t/p/w185/dJjhJlA9MyI51KLy2PYMKivJfsO.jpg",
+              "episode_page_url": "https://example.com/episode/bucchigiri-1x5/",
+              "episode_main_poster": "https://image.tmdb.org/t/p/w185/bhtkmLdMleHtGTq267VqhePgp5S.jpg",
+              "iframe_embeds": [
+                {
+                  "option": 1,
+                  "url": "https://vidstreaming.xyz/v/kvpWaLEnP7dR/"
+                },
+                {
+                  "option": 2,
+                  "url": "https://rubystm.com/e/cyw4bzra2g3q.html"
+                },
+                {
+                  "option": 3,
+                  "url": "https://short.icu/hGo9OmXwS"
+                },
+                {
+                  "option": 4,
+                  "url": "https://gdmirrorbot.nl/embed/a5w6i1d"
+                },
+                {
+                  "option": 5,
+                  "url": "https://gdmirrorbot.nl/embed/lifx52g"
+                },
+                {
+                  "option": 6,
+                  "url": "https://gdmirrorbot.nl/embed/hlhtgkt"
+                },
+                {
+                  "option": 7,
+                  "url": "https://animeworld.site/embed/226905/1-5"
+                },
+                {
+                  "option": null,
+                  "url": "https://play.zephyrflick.top/video/07a96b1f61097ccb54be14d6a47439b0"
+                }
+              ]
+            },
+            {
+              "episode_number": 6,
+              "episode_title": "Episode 6",
+              "episode_card_thumbnail": "https://image.tmdb.org/t/p/w185/rofoNh84n3mOrs4QPD3JWABmMGl.jpg",
+              "episode_page_url": "https://example.com/episode/bucchigiri-1x6/",
+              "episode_main_poster": "https://image.tmdb.org/t/p/w185/bhtkmLdMleHtGTq267VqhePgp5S.jpg",
+              "iframe_embeds": [
+                {
+                  "option": 1,
+                  "url": "https://vidstreaming.xyz/v/t7r9qhKOtfYL/"
+                },
+                {
+                  "option": 2,
+                  "url": "https://rubystm.com/e/qjj84jhuizaw.html"
+                },
+                {
+                  "option": 3,
+                  "url": "https://short.icu/Iua1YPQ1E"
+                },
+                {
+                  "option": 4,
+                  "url": "https://gdmirrorbot.nl/embed/ru06wjn"
+                },
+                {
+                  "option": 5,
+                  "url": "https://gdmirrorbot.nl/embed/x4xfpro"
+                },
+                {
+                  "option": 6,
+                  "url": "https://gdmirrorbot.nl/embed/dxt13vc"
+                },
+                {
+                  "option": 7,
+                  "url": "https://animeworld.site/embed/226905/1-6"
+                },
+                {
+                  "option": null,
+                  "url": "https://play.zephyrflick.top/video/f79921bbae40a577928b76d2fc3edc2a"
+                }
+              ]
+            },
+            {
+              "episode_number": 7,
+              "episode_title": "Episode 7",
+              "episode_card_thumbnail": "https://image.tmdb.org/t/p/w185/t2BV6UVMkJy1JNq7bEIQRPPID8j.jpg",
+              "episode_page_url": "https://example.com/episode/bucchigiri-1x7/",
+              "episode_main_poster": "https://image.tmdb.org/t/p/w185/bhtkmLdMleHtGTq267VqhePgp5S.jpg",
+              "iframe_embeds": [
+                {
+                  "option": 1,
+                  "url": "https://vidstreaming.xyz/v/wOaOCdWhNlS0/"
+                },
+                {
+                  "option": 2,
+                  "url": "https://rubystm.com/e/icp5y1q2q8u6.html"
+                },
+                {
+                  "option": 3,
+                  "url": "https://short.icu/4bOUfY9O5"
+                },
+                {
+                  "option": 4,
+                  "url": "https://gdmirrorbot.nl/embed/oyaxrn2"
+                },
+                {
+                  "option": 5,
+                  "url": "https://gdmirrorbot.nl/embed/vo8qj1g"
+                },
+                {
+                  "option": 6,
+                  "url": "https://gdmirrorbot.nl/embed/t8z8hwt"
+                },
+                {
+                  "option": 7,
+                  "url": "https://animeworld.site/embed/226905/1-7"
+                },
+                {
+                  "option": null,
+                  "url": "https://play.zephyrflick.top/video/7f5d04d189dfb634e6a85bb9d9adf21e"
+                }
+              ]
+            },
+            {
+              "episode_number": 8,
+              "episode_title": "Episode 8",
+              "episode_card_thumbnail": "https://image.tmdb.org/t/p/w185/kPWq2mf7IcvDaa8G6tJgCh5FHRh.jpg",
+              "episode_page_url": "https://example.com/episode/bucchigiri-1x8/",
+              "episode_main_poster": "https://image.tmdb.org/t/p/w185/bhtkmLdMleHtGTq267VqhePgp5S.jpg",
+              "iframe_embeds": [
+                {
+                  "option": 1,
+                  "url": "https://vidstreaming.xyz/v/pFWG82FvDFeh/"
+                },
+                {
+                  "option": 2,
+                  "url": "https://rubystm.com/e/6lonur8p5bpy.html"
+                },
+                {
+                  "option": 3,
+                  "url": "https://short.icu/RFGBStt62"
+                },
+                {
+                  "option": 4,
+                  "url": "https://gdmirrorbot.nl/embed/al3mh2r"
+                },
+                {
+                  "option": 5,
+                  "url": "https://gdmirrorbot.nl/embed/p2qqni2"
+                },
+                {
+                  "option": 6,
+                  "url": "https://gdmirrorbot.nl/embed/xdd1w72"
+                },
+                {
+                  "option": 7,
+                  "url": "https://animeworld.site/embed/226905/1-8"
+                },
+                {
+                  "option": null,
+                  "url": "https://play.zephyrflick.top/video/109a0ca3bc27f3e96597370d5c8cf03d"
+                }
+              ]
+            },
+            {
+              "episode_number": 9,
+              "episode_title": "Episode 9",
+              "episode_card_thumbnail": "https://image.tmdb.org/t/p/w185/6h8L9LNIb9WJZOqOh6ST7H6dttd.jpg",
+              "episode_page_url": "https://example.com/episode/bucchigiri-1x9/",
+              "episode_main_poster": "https://image.tmdb.org/t/p/w185/bhtkmLdMleHtGTq267VqhePgp5S.jpg",
+              "iframe_embeds": [
+                {
+                  "option": 1,
+                  "url": "https://vidstreaming.xyz/v/o1GOWq74fmML/"
+                },
+                {
+                  "option": 2,
+                  "url": "https://rubystm.com/e/y9xnw48eaypj.html"
+                },
+                {
+                  "option": 3,
+                  "url": "https://short.icu/JQh9qg4Ja"
+                },
+                {
+                  "option": 4,
+                  "url": "https://gdmirrorbot.nl/embed/o92o8nm"
+                },
+                {
+                  "option": 5,
+                  "url": "https://gdmirrorbot.nl/embed/ep01r93"
+                },
+                {
+                  "option": 6,
+                  "url": "https://gdmirrorbot.nl/embed/c01gtoc"
+                },
+                {
+                  "option": 7,
+                  "url": "https://animeworld.site/embed/226905/1-9"
+                },
+                {
+                  "option": null,
+                  "url": "https://play.zephyrflick.top/video/3328bdf9a4b9504b9398284244fe97c2"
+                }
+              ]
+            },
+            {
+              "episode_number": 10,
+              "episode_title": "Episode 10",
+              "episode_card_thumbnail": "https://image.tmdb.org/t/p/w185/9oKai5MEkEnNwV5sxQ6pXPXRqGH.jpg",
+              "episode_page_url": "https://example.com/episode/bucchigiri-1x10/",
+              "episode_main_poster": "https://image.tmdb.org/t/p/w185/bhtkmLdMleHtGTq267VqhePgp5S.jpg",
+              "iframe_embeds": [
+                {
+                  "option": 1,
+                  "url": "https://vidstreaming.xyz/v/0KFzlaeDbypr/"
+                },
+                {
+                  "option": 2,
+                  "url": "https://rubystm.com/e/51om9gkddpj0.html"
+                },
+                {
+                  "option": 3,
+                  "url": "https://short.icu/kMZvS6YiT"
+                },
+                {
+                  "option": 4,
+                  "url": "https://gdmirrorbot.nl/embed/z5pcd21"
+                },
+                {
+                  "option": 5,
+                  "url": "https://gdmirrorbot.nl/embed/xnaw2bd"
+                },
+                {
+                  "option": 6,
+                  "url": "https://gdmirrorbot.nl/embed/zzv29g0"
+                },
+                {
+                  "option": 7,
+                  "url": "https://animeworld.site/embed/226905/1-10"
+                },
+                {
+                  "option": null,
+                  "url": "https://play.zephyrflick.top/video/556f391937dfd4398cbac35e050a2177"
+                }
+              ]
+            },
+            {
+              "episode_number": 11,
+              "episode_title": "Episode 11",
+              "episode_card_thumbnail": "https://image.tmdb.org/t/p/w185/rMSlEYyz8Otir6d9nBuI1zd8so3.jpg",
+              "episode_page_url": "https://example.com/episode/bucchigiri-1x11/",
+              "episode_main_poster": "https://image.tmdb.org/t/p/w185/bhtkmLdMleHtGTq267VqhePgp5S.jpg",
+              "iframe_embeds": [
+                {
+                  "option": 1,
+                  "url": "https://vidstreaming.xyz/v/aS3Sq9EMUcYW/"
+                },
+                {
+                  "option": 2,
+                  "url": "https://rubystm.com/e/s7zpeqtv852c.html"
+                },
+                {
+                  "option": 3,
+                  "url": "https://short.icu/DHF0UGc2C"
+                },
+                {
+                  "option": 4,
+                  "url": "https://gdmirrorbot.nl/embed/uw8h32z"
+                },
+                {
+                  "option": 5,
+                  "url": "https://gdmirrorbot.nl/embed/eha24kl"
+                },
+                {
+                  "option": 6,
+                  "url": "https://gdmirrorbot.nl/embed/kgz0w27"
+                },
+                {
+                  "option": 7,
+                  "url": "https://animeworld.site/embed/226905/1-11"
+                },
+                {
+                  "option": null,
+                  "url": "https://play.zephyrflick.top/video/24681928425f5a9133504de568f5f6df"
+                }
+              ]
+            },
+            {
+              "episode_number": 12,
+              "episode_title": "Episode 12",
+              "episode_card_thumbnail": "https://image.tmdb.org/t/p/w185/9UiyBjxxJiYTxRubOMfIbMFuX4N.jpg",
+              "episode_page_url": "https://example.com/episode/bucchigiri-1x12/",
+              "episode_main_poster": "https://image.tmdb.org/t/p/w185/bhtkmLdMleHtGTq267VqhePgp5S.jpg",
+              "iframe_embeds": [
+                {
+                  "option": 1,
+                  "url": "https://vidstreaming.xyz/v/Y4yHb2vgQcAJ/"
+                },
+                {
+                  "option": 2,
+                  "url": "https://rubystm.com/e/vm25ablbwnum.html"
+                },
+                {
+                  "option": 3,
+                  "url": "https://short.icu/VZGY_Dyhj"
+                },
+                {
+                  "option": 4,
+                  "url": "https://gdmirrorbot.nl/embed/mq3f7xr"
+                },
+                {
+                  "option": 5,
+                  "url": "https://gdmirrorbot.nl/embed/appyjss"
+                },
+                {
+                  "option": 6,
+                  "url": "https://gdmirrorbot.nl/embed/vljlq9e"
+                },
+                {
+                  "option": 7,
+                  "url": "https://animeworld.site/embed/226905/1-12"
+                },
+                {
+                  "option": null,
+                  "url": "https://play.zephyrflick.top/video/08d98638c6fcd194a4b1e6992063e944"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "movie",
+      "url": "https://example.com/movies/buddha-2-the-endless-journey/",
+      "title": "Buddha 2: The Endless Journey",
+      "description": "Watch Buddha 2: The Endless Journey online for free in HD online. Available in Hindi, Tamil, Telugu & More dubbed versions. Stream or Download now!",
+      "release_year": 2014,
+      "genres": [
+        "Animation",
+        "Anime Movies",
+        "Drama",
+        "Hindi",
+        "History",
+        "Japaneses",
+        "Tamil"
+      ],
+      "thumbnail": "https://image.tmdb.org/t/p/w185/tCCDH7S0J7yP4OBXj0E4m3WDYW4.jpg",
+      "tmdb_id": null,
+      "tvdb_id": null,
+      "languages": [],
+      "movie_poster": "https://image.tmdb.org/t/p/w185/tCCDH7S0J7yP4OBXj0E4m3WDYW4.jpg",
+      "iframe_embeds": [
+        "https://vidstreaming.xyz/v/a6xXVyh6GU00/",
+        "https://rubystm.com/embed-v96wb9d2elwg.html",
+        "https://short.icu/77fqvBsNZ",
+        "https://gdmirrorbot.nl/embed/pnq1zwk",
+        "https://gdmirrorbot.nl/embed/lq9oa25",
+        "https://gdmirrorbot.nl/embed/rqw8muo"
+      ]
+    },
+    {
+      "type": "movie",
+      "url": "https://example.com/movies/buddha-the-great-departure/",
+      "title": "Buddha: The Great Departure",
+      "description": "Watch Buddha: The Great Departure online for free in HD online. Available in Hindi, Tamil, Telugu & More dubbed versions. Stream or Download now!",
+      "release_year": 2011,
+      "genres": [
+        "Adventure",
+        "Animation",
+        "Drama",
+        "History"
+      ],
+      "thumbnail": "https://image.tmdb.org/t/p/w185/idrwvZygykOie3KnkgWc0752Oe5.jpg",
+      "tmdb_id": null,
+      "tvdb_id": null,
+      "languages": [],
+      "movie_poster": "https://image.tmdb.org/t/p/w185/idrwvZygykOie3KnkgWc0752Oe5.jpg",
+      "iframe_embeds": [
+        "https://vidstreaming.xyz/v/VREBf93UR7r4/",
+        "https://bullstream.xyz/watch?v=SLZ2DU5Q",
+        "https://streamsb.net/e/51v3jb8n25qx.html",
+        "https://filemoon.to/e/30sxlm9ktvi4/_Toonhub4u__Buddha__The_Great_Departure_in__Hindi_-Japanese__480p.mp4",
+        "https://streamhide.to/e/snxx7lv5ihr4"
+      ]
+    },
+    {
+      "type": "series",
+      "url": "https://example.com/series/buddy-daddies/",
+      "title": "Buddy Daddies",
+      "description": "Watch Buddy Daddies online for free in HD online. Available in Hindi, Tamil, Telugu & More dubbed versions. Stream or Download now! When two hit",
+      "release_year": 2023,
+      "genres": [
+        "Action & Adventure",
+        "Animation",
+        "Anime Series",
+        "Comedy",
+        "Crime",
+        "Crunchyroll"
+      ],
+      "thumbnail": "https://image.tmdb.org/t/p/w185/qjRWZ1Ak9Ag6EvcA5LNhphqX8oV.jpg",
+      "tmdb_id": null,
+      "tvdb_id": null,
+      "languages": [],
+      "total_seasons": 1,
+      "seasons": [
+        {
+          "season_number": 1,
+          "season_poster": "https://image.tmdb.org/t/p/w185/2rbPFzFE3rFOfgUGIASlcq7q7wO.jpg",
+          "episodes": [
+            {
+              "episode_number": 1,
+              "episode_title": "Episode 1",
+              "episode_card_thumbnail": "https://image.tmdb.org/t/p/w185/2rbPFzFE3rFOfgUGIASlcq7q7wO.jpg",
+              "episode_page_url": "https://example.com/episode/buddy-daddies-1x1/",
+              "episode_main_poster": "https://image.tmdb.org/t/p/w185/qjRWZ1Ak9Ag6EvcA5LNhphqX8oV.jpg",
+              "iframe_embeds": [
+                {
+                  "option": 1,
+                  "url": "https://vidstreaming.xyz/v/4JTWBuQC3oLp/"
+                },
+                {
+                  "option": 2,
+                  "url": "https://rubystm.com/e/an8b3i88u6wp.html"
+                },
+                {
+                  "option": 3,
+                  "url": "https://short.icu/SRBx5T9sv"
+                },
+                {
+                  "option": 4,
+                  "url": "https://gdmirrorbot.nl/embed/zii9ghd"
+                },
+                {
+                  "option": 5,
+                  "url": "https://gdmirrorbot.nl/embed/kmggehp"
+                },
+                {
+                  "option": 6,
+                  "url": "https://gdmirrorbot.nl/embed/rovlic6"
+                },
+                {
+                  "option": null,
+                  "url": "https://play.zephyrflick.top/video/b977b532403e14d6681a00f78f95506e"
+                }
+              ]
+            },
+            {
+              "episode_number": 2,
+              "episode_title": "Episode 2",
+              "episode_card_thumbnail": "https://image.tmdb.org/t/p/w185/6FrolvHRek3yqw3ESWXOKsL1Icg.jpg",
+              "episode_page_url": "https://example.com/episode/buddy-daddies-1x2/",
+              "episode_main_poster": "https://image.tmdb.org/t/p/w185/qjRWZ1Ak9Ag6EvcA5LNhphqX8oV.jpg",
+              "iframe_embeds": [
+                {
+                  "option": 1,
+                  "url": "https://vidstreaming.xyz/v/BJAoapOw97za/"
+                },
+                {
+                  "option": 2,
+                  "url": "https://rubystm.com/e/p8j085m5gufr.html"
+                },
+                {
+                  "option": 3,
+                  "url": "https://short.icu/iUDaBW_e9"
+                },
+                {
+                  "option": 4,
+                  "url": "https://gdmirrorbot.nl/embed/gm29z5v"
+                },
+                {
+                  "option": 5,
+                  "url": "https://gdmirrorbot.nl/embed/bozdrru"
+                },
+                {
+                  "option": 6,
+                  "url": "https://gdmirrorbot.nl/embed/tfqql2i"
+                },
+                {
+                  "option": null,
+                  "url": "https://play.zephyrflick.top/video/c0167d1ca6ea4be5f7907b98a20fc225"
+                }
+              ]
+            },
+            {
+              "episode_number": 3,
+              "episode_title": "Episode 3",
+              "episode_card_thumbnail": "https://image.tmdb.org/t/p/w185/k6EyRGqSQT02ugGGIsQb14NDa0m.jpg",
+              "episode_page_url": "https://example.com/episode/buddy-daddies-1x3/",
+              "episode_main_poster": "https://image.tmdb.org/t/p/w185/qjRWZ1Ak9Ag6EvcA5LNhphqX8oV.jpg",
+              "iframe_embeds": [
+                {
+                  "option": 1,
+                  "url": "https://vidstreaming.xyz/v/Dq9A2KTbp039/"
+                },
+                {
+                  "option": 2,
+                  "url": "https://rubystm.com/e/knnauvpkky34.html"
+                },
+                {
+                  "option": 3,
+                  "url": "https://short.icu/4JMQvGarm"
+                },
+                {
+                  "option": 4,
+                  "url": "https://gdmirrorbot.nl/embed/gst3hl5"
+                },
+                {
+                  "option": 5,
+                  "url": "https://gdmirrorbot.nl/embed/mymsoy1"
+                },
+                {
+                  "option": 6,
+                  "url": "https://gdmirrorbot.nl/embed/trbi0qj"
+                },
+                {
+                  "option": null,
+                  "url": "https://play.zephyrflick.top/video/a6640ad0aca7033809ffa7165c3040f9"
+                }
+              ]
+            },
+            {
+              "episode_number": 4,
+              "episode_title": "Episode 4",
+              "episode_card_thumbnail": "https://image.tmdb.org/t/p/w185/6aFZCESEW4tDewkYORy5gSDLYvw.jpg",
+              "episode_page_url": "https://example.com/episode/buddy-daddies-1x4/",
+              "episode_main_poster": "https://image.tmdb.org/t/p/w185/qjRWZ1Ak9Ag6EvcA5LNhphqX8oV.jpg",
+              "iframe_embeds": [
+                {
+                  "option": 1,
+                  "url": "https://vidstreaming.xyz/v/Nft6XOPhUtH4/"
+                },
+                {
+                  "option": 2,
+                  "url": "https://stmruby.com/e/ybbdtopamdis.html"
+                },
+                {
+                  "option": 3,
+                  "url": "https://short.icu/jFnrHvQhV"
+                },
+                {
+                  "option": 4,
+                  "url": "https://gdmirrorbot.nl/embed/j1t771c"
+                },
+                {
+                  "option": 5,
+                  "url": "https://gdmirrorbot.nl/embed/ofvwitl"
+                },
+                {
+                  "option": 6,
+                  "url": "https://gdmirrorbot.nl/embed/jr5jmt7"
+                },
+                {
+                  "option": null,
+                  "url": "https://play.zephyrflick.top/video/92350dee085a781753d9301fea11d51c"
+                }
+              ]
+            },
+            {
+              "episode_number": 5,
+              "episode_title": "Episode 5",
+              "episode_card_thumbnail": "https://image.tmdb.org/t/p/w185/cCN2cyqwiwgkbyUY7sgC1RXZ37N.jpg",
+              "episode_page_url": "https://example.com/episode/buddy-daddies-1x5/",
+              "episode_main_poster": "https://image.tmdb.org/t/p/w185/qjRWZ1Ak9Ag6EvcA5LNhphqX8oV.jpg",
+              "iframe_embeds": [
+                {
+                  "option": 1,
+                  "url": "https://vidstreaming.xyz/v/5QZkRtobIp5W/"
+                },
+                {
+                  "option": 2,
+                  "url": "https://rubystm.com/e/agfc92quvkox.html"
+                },
+                {
+                  "option": 3,
+                  "url": "https://short.icu/hQQunXh5I"
+                },
+                {
+                  "option": 4,
+                  "url": "https://gdmirrorbot.nl/embed/fellfhi"
+                },
+                {
+                  "option": 5,
+                  "url": "https://gdmirrorbot.nl/embed/eayhj3z"
+                },
+                {
+                  "option": 6,
+                  "url": "https://gdmirrorbot.nl/embed/c1f3egy"
+                },
+                {
+                  "option": null,
+                  "url": "https://play.zephyrflick.top/video/3d3103fc27ffaea9fcbaebd91c8fff07"
+                }
+              ]
+            },
+            {
+              "episode_number": 6,
+              "episode_title": "Episode 6",
+              "episode_card_thumbnail": "https://image.tmdb.org/t/p/w185/zAJcQ5b6HUUQqFhnJ6lp24hNsrc.jpg",
+              "episode_page_url": "https://example.com/episode/buddy-daddies-1x6/",
+              "episode_main_poster": "https://image.tmdb.org/t/p/w185/qjRWZ1Ak9Ag6EvcA5LNhphqX8oV.jpg",
+              "iframe_embeds": [
+                {
+                  "option": 1,
+                  "url": "https://vidstreaming.xyz/v/aqMkvxAhaOv7/"
+                },
+                {
+                  "option": 2,
+                  "url": "https://rubystm.com/e/sfunxv6tz1ie.html"
+                },
+                {
+                  "option": 3,
+                  "url": "https://short.icu/Pu1kQtdiQs"
+                },
+                {
+                  "option": 4,
+                  "url": "https://gdmirrorbot.nl/embed/xco0n9q"
+                },
+                {
+                  "option": 5,
+                  "url": "https://gdmirrorbot.nl/embed/kmf9xpl"
+                },
+                {
+                  "option": 6,
+                  "url": "https://gdmirrorbot.nl/embed/g5rqsap"
+                },
+                {
+                  "option": null,
+                  "url": "https://play.zephyrflick.top/video/2191b602b73b93ec19da67d1b7e349c6"
+                }
+              ]
+            },
+            {
+              "episode_number": 7,
+              "episode_title": "Episode 7",
+              "episode_card_thumbnail": "https://image.tmdb.org/t/p/w185/erd8LeHhH2e6s9PYUVBYbAMvApY.jpg",
+              "episode_page_url": "https://example.com/episode/buddy-daddies-1x7/",
+              "episode_main_poster": "https://image.tmdb.org/t/p/w185/qjRWZ1Ak9Ag6EvcA5LNhphqX8oV.jpg",
+              "iframe_embeds": [
+                {
+                  "option": 1,
+                  "url": "https://vidstreaming.xyz/v/0tJpSajSh4oJ/"
+                },
+                {
+                  "option": 2,
+                  "url": "https://rubystm.com/e/tfu6610o2h0r.html"
+                },
+                {
+                  "option": 3,
+                  "url": "https://short.icu/BD195pfPB"
+                },
+                {
+                  "option": 4,
+                  "url": "https://gdmirrorbot.nl/embed/qnte3sh"
+                },
+                {
+                  "option": 5,
+                  "url": "https://gdmirrorbot.nl/embed/ma3p9u2"
+                },
+                {
+                  "option": 6,
+                  "url": "https://gdmirrorbot.nl/embed/qh5lu9s"
+                },
+                {
+                  "option": null,
+                  "url": "https://play.zephyrflick.top/video/97737a7937a18cf131d9e21eda811113"
+                }
+              ]
+            },
+            {
+              "episode_number": 8,
+              "episode_title": "Episode 8",
+              "episode_card_thumbnail": "https://image.tmdb.org/t/p/w185/7JlNlufXBKreE9dudnFk05QCeYf.jpg",
+              "episode_page_url": "https://example.com/episode/buddy-daddies-1x8/",
+              "episode_main_poster": "https://image.tmdb.org/t/p/w185/qjRWZ1Ak9Ag6EvcA5LNhphqX8oV.jpg",
+              "iframe_embeds": [
+                {
+                  "option": 1,
+                  "url": "https://vidstreaming.xyz/v/I4xRlqHINIg5/"
+                },
+                {
+                  "option": 2,
+                  "url": "https://rubystm.com/e/vwpnlugdj6yw.html"
+                },
+                {
+                  "option": 3,
+                  "url": "https://short.icu/Zao7ZxonS"
+                },
+                {
+                  "option": 4,
+                  "url": "https://gdmirrorbot.nl/embed/l83tzej"
+                },
+                {
+                  "option": 5,
+                  "url": "https://gdmirrorbot.nl/embed/na2uqi1"
+                },
+                {
+                  "option": 6,
+                  "url": "https://gdmirrorbot.nl/embed/gnvsssk"
+                },
+                {
+                  "option": null,
+                  "url": "https://play.zephyrflick.top/video/7867d6557b82ed3b5d61e6591a2a2fd3"
+                }
+              ]
+            },
+            {
+              "episode_number": 9,
+              "episode_title": "Episode 9",
+              "episode_card_thumbnail": "https://image.tmdb.org/t/p/w185/3hYu8kNwErNTEIyqug7R4wihqUd.jpg",
+              "episode_page_url": "https://example.com/episode/buddy-daddies-1x9/",
+              "episode_main_poster": "https://image.tmdb.org/t/p/w185/qjRWZ1Ak9Ag6EvcA5LNhphqX8oV.jpg",
+              "iframe_embeds": [
+                {
+                  "option": 1,
+                  "url": "https://vidstreaming.xyz/v/JZmBGNmg8wWJ/"
+                },
+                {
+                  "option": 2,
+                  "url": "https://rubystm.com/e/dco4orq22jx5.html"
+                },
+                {
+                  "option": 3,
+                  "url": "https://short.icu/Vr7LqyF0t"
+                },
+                {
+                  "option": 4,
+                  "url": "https://vidmoly.me/w/v87ogtfumn28"
+                },
+                {
+                  "option": 5,
+                  "url": "https://gdmirrorbot.nl/embed/das2gtt"
+                },
+                {
+                  "option": 6,
+                  "url": "https://gdmirrorbot.nl/embed/eazgaik"
+                },
+                {
+                  "option": 7,
+                  "url": "https://gdmirrorbot.nl/embed/zh5ypk4"
+                },
+                {
+                  "option": null,
+                  "url": "https://play.zephyrflick.top/video/d04eb5de4d99080be674f159197a514a"
+                }
+              ]
+            },
+            {
+              "episode_number": 10,
+              "episode_title": "Episode 10",
+              "episode_card_thumbnail": "https://image.tmdb.org/t/p/w185/yPEKlsMCFlEbZ6vCz46EuXZPbx6.jpg",
+              "episode_page_url": "https://example.com/episode/buddy-daddies-1x10/",
+              "episode_main_poster": "https://image.tmdb.org/t/p/w185/qjRWZ1Ak9Ag6EvcA5LNhphqX8oV.jpg",
+              "iframe_embeds": [
+                {
+                  "option": 1,
+                  "url": "https://vidstreaming.xyz/v/8PhCS9EFw9bi/"
+                },
+                {
+                  "option": 2,
+                  "url": "https://rubystm.com/e/lk4pjib7ta7y.html"
+                },
+                {
+                  "option": 3,
+                  "url": "https://short.icu/N5BhpF4sR"
+                },
+                {
+                  "option": 4,
+                  "url": "https://gdmirrorbot.nl/embed/vb23b4w"
+                },
+                {
+                  "option": 5,
+                  "url": "https://gdmirrorbot.nl/embed/kx52lke"
+                },
+                {
+                  "option": 6,
+                  "url": "https://gdmirrorbot.nl/embed/vr4ed5p"
+                },
+                {
+                  "option": null,
+                  "url": "https://play.zephyrflick.top/video/316282ddb77e11b0b58c60ed59b1e308"
+                }
+              ]
+            },
+            {
+              "episode_number": 11,
+              "episode_title": "Episode 11",
+              "episode_card_thumbnail": "https://image.tmdb.org/t/p/w185/mhfsXbic1g4dKclKuMqxzASWeGs.jpg",
+              "episode_page_url": "https://example.com/episode/buddy-daddies-1x11/",
+              "episode_main_poster": "https://image.tmdb.org/t/p/w185/qjRWZ1Ak9Ag6EvcA5LNhphqX8oV.jpg",
+              "iframe_embeds": [
+                {
+                  "option": 1,
+                  "url": "https://vidstreaming.xyz/v/4heWhBowTgS4/"
+                },
+                {
+                  "option": 2,
+                  "url": "https://rubystm.com/e/5zk1clh0bc2t.html"
+                },
+                {
+                  "option": 3,
+                  "url": "https://vidmoly.me/w/b96uw6lfsrce"
+                },
+                {
+                  "option": 4,
+                  "url": "https://short.icu/rMqts8XIe"
+                },
+                {
+                  "option": 5,
+                  "url": "https://gdmirrorbot.nl/embed/nckzrof"
+                },
+                {
+                  "option": 6,
+                  "url": "https://gdmirrorbot.nl/embed/tda5bwy"
+                },
+                {
+                  "option": 7,
+                  "url": "https://gdmirrorbot.nl/embed/jqiqncm"
+                },
+                {
+                  "option": null,
+                  "url": "https://play.zephyrflick.top/video/d6428eecbe0f7dff83fc607c5044b2b9"
+                }
+              ]
+            },
+            {
+              "episode_number": 12,
+              "episode_title": "Episode 12",
+              "episode_card_thumbnail": "https://image.tmdb.org/t/p/w185/7OqNCVDXo70uxQ7Nef1k7Us5lj0.jpg",
+              "episode_page_url": "https://example.com/episode/buddy-daddies-1x12/",
+              "episode_main_poster": "https://image.tmdb.org/t/p/w185/qjRWZ1Ak9Ag6EvcA5LNhphqX8oV.jpg",
+              "iframe_embeds": [
+                {
+                  "option": 1,
+                  "url": "https://vidstreaming.xyz/v/79j8mX1kY41N/"
+                },
+                {
+                  "option": 2,
+                  "url": "https://rubystm.com/e/agttjd5ahu3q.html"
+                },
+                {
+                  "option": 3,
+                  "url": "https://vidmoly.me/w/d0xurpgasqa5"
+                },
+                {
+                  "option": 4,
+                  "url": "https://short.icu/Ma1bUeNTZz"
+                },
+                {
+                  "option": 5,
+                  "url": "https://gdmirrorbot.nl/embed/qv6vmz8"
+                },
+                {
+                  "option": 6,
+                  "url": "https://gdmirrorbot.nl/embed/h15orsh"
+                },
+                {
+                  "option": 7,
+                  "url": "https://gdmirrorbot.nl/embed/o31qjyb"
+                },
+                {
+                  "option": null,
+                  "url": "https://play.zephyrflick.top/video/16fa2b0294e410b2551c3bf6965c0853"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "movie",
+      "url": "https://example.com/movies/bugs-bunnys-3rd-movie-1001-rabbit-tales/",
+      "title": "Bugs Bunny's 3rd Movie: 1001 Rabbit Tales",
+      "description": "Watch Bugs Bunny's 3rd Movie: 1001 Rabbit Tales online for free in HD online. Available in Hindi, Tamil, Telugu & More dubbed versions. Stream or",
+      "release_year": 1982,
+      "genres": [
+        "Adventure",
+        "Animation",
+        "Animation & Cartoon Movies",
+        "Comedy",
+        "English",
+        "Family",
+        "Hindi",
+        "Music"
+      ],
+      "thumbnail": "https://image.tmdb.org/t/p/w185/wDXqtMTh88qCY0afA6JSXTxYHn3.jpg",
+      "tmdb_id": null,
+      "tvdb_id": null,
+      "languages": [],
+      "movie_poster": "https://image.tmdb.org/t/p/w185/wDXqtMTh88qCY0afA6JSXTxYHn3.jpg",
+      "iframe_embeds": [
+        "https://www.youtube.com/embed/67rXrioVVmM"
+      ]
+    },
+    {
+      "type": "movie",
+      "url": "https://example.com/movies/bunyan-and-babe/",
+      "title": "Bunyan and Babe",
+      "description": "Watch Bunyan and Babe online for free in HD online. Available in Hindi, Tamil, Telugu & More dubbed versions. Stream or Download now! Travis and",
+      "release_year": 2017,
+      "genres": [
+        "Adventure",
+        "Animation",
+        "Animation & Cartoon",
+        "Comedy",
+        "Family",
+        "Fantasy"
+      ],
+      "thumbnail": "https://image.tmdb.org/t/p/w185/1r3aKyYbIWZwzIRdMNO9EJFFUek.jpg",
+      "tmdb_id": null,
+      "tvdb_id": null,
+      "languages": [],
+      "movie_poster": "https://image.tmdb.org/t/p/w185/1r3aKyYbIWZwzIRdMNO9EJFFUek.jpg",
+      "iframe_embeds": [
+        "https://vidstreaming.xyz/v/VAJFzI8pHSdM/",
+        "https://filemoon.to/e/o7lbkawc8ivl/_Toonhub4u__Bunyan_and_Babe__40_2017_41__in__Hindi-Tamil-Telugu-Eng__480p_SD.mp4",
+        "https://streamsb.net/e/ojtoymrcayq8.html",
+        "https://filepress.lol/video/639cc25c51e870832958ca83"
+      ]
+    },
+    {
+      "type": "movie",
+      "url": "https://example.com/movies/cars/",
+      "title": "Cars",
+      "description": "Watch Cars online for free in HD online. Available in Hindi, Tamil, Telugu & More dubbed versions. Stream or Download now! Lightning McQueen, a",
+      "release_year": 2006,
+      "genres": [
+        "Adventure",
+        "Animation",
+        "Animation & Cartoon Movies",
+        "Comedy",
+        "Family",
+        "Kids",
+        "Sport",
+        "TV Movie"
+      ],
+      "thumbnail": "https://image.tmdb.org/t/p/w185/abW5AzHDaIK1n9C36VdAeOwORRA.jpg",
+      "tmdb_id": null,
+      "tvdb_id": null,
+      "languages": [],
+      "movie_poster": "https://image.tmdb.org/t/p/w185/abW5AzHDaIK1n9C36VdAeOwORRA.jpg",
+      "iframe_embeds": [
+        "https://vidstreaming.xyz/v/EMzKqRh31lFE/",
+        "https://rubystm.com/embed-h3d17as8odp8.html",
+        "https://vidstreaming.xyz/v/LWpU2x9WiuX1/",
+        "https://rubystm.com/embed-d4ggkq2ys5jc.html"
+      ]
+    },
+    {
+      "type": "movie",
+      "url": "https://example.com/movies/cars-2/",
+      "title": "Cars 2",
+      "description": "Watch Cars 2 online for free in HD online. Available in Hindi, Tamil, Telugu & More dubbed versions. Stream or Download now! Star race car",
+      "release_year": 2011,
+      "genres": [
+        "Adventure",
+        "Animation",
+        "Animation & Cartoon Movies",
+        "Comedy",
+        "Family",
+        "Sport",
+        "TV Movie"
+      ],
+      "thumbnail": "https://image.tmdb.org/t/p/w185/okIz1HyxeVOMzYwwHUjH2pHi74I.jpg",
+      "tmdb_id": null,
+      "tvdb_id": null,
+      "languages": [],
+      "movie_poster": "https://image.tmdb.org/t/p/w185/okIz1HyxeVOMzYwwHUjH2pHi74I.jpg",
+      "iframe_embeds": [
+        "https://vidstreaming.xyz/v/ObUmowpwBPx3/",
+        "https://rubystm.com/embed-wmu08936xctj.html"
+      ]
+    },
+    {
+      "type": "movie",
+      "url": "https://example.com/movies/cars-3/",
+      "title": "Cars 3",
+      "description": "Watch Cars 3 online for free in HD online. Available in Hindi, Tamil, Telugu & More dubbed versions. Stream or Download now! Blindsided by a new",
+      "release_year": 2017,
+      "genres": [
+        "Adventure",
+        "Animation",
+        "Animation & Cartoon Movies",
+        "Comedy",
+        "Family",
+        "Sport",
+        "TV Movie"
+      ],
+      "thumbnail": "https://image.tmdb.org/t/p/w185/jJ8TnHvWHaVadW5JJjGYsM07j9i.jpg",
+      "tmdb_id": null,
+      "tvdb_id": null,
+      "languages": [],
+      "movie_poster": "https://image.tmdb.org/t/p/w185/jJ8TnHvWHaVadW5JJjGYsM07j9i.jpg",
+      "iframe_embeds": [
+        "https://vidstreaming.xyz/v/lJqacYffwYQ6/",
+        "https://rubystm.com/embed-u1vpusjd7ml6.html",
+        "https://vidstreaming.xyz/v/WQwza4XLPNxn/",
+        "https://rubystm.com/embed-5ga54brndgc8.html"
+      ]
+    },
+    {
+      "type": "series",
+      "url": "https://example.com/series/my-hero-academia-final-season/",
+      "title": "My Hero Academia Final Season",
+      "description": "Watch My Hero Academia Final Season online for free in HD online. Available in Hindi, Tamil, Telugu & More dubbed versions. Stream or Download now!",
+      "release_year": 2016,
+      "genres": [
+        "Action & Adventure",
+        "Animation",
+        "Anime Series",
+        "Japaneses",
+        "Sci-Fi & Fantasy"
+      ],
+      "thumbnail": "https://image.tmdb.org/t/p/w185/4GcmkVQ8YSxK4SGxBAOVHQbKTN6.jpg",
+      "tmdb_id": null,
+      "tvdb_id": null,
+      "languages": [],
+      "total_seasons": 1,
+      "seasons": [
+        {
+          "season_number": 1,
+          "season_poster": null,
+          "episodes": [],
+          "error": "Season AJAX failed after 3 attempts: Season response empty"
+        }
+      ]
+    },
+    {
+      "type": "series",
+      "url": "https://example.com/series/ninja-boy-rantaro/",
+      "title": "Ninja Boy Rantaro",
+      "description": "Watch Ninja Boy Rantaro online for free in HD online. Available in Hindi, Tamil, Telugu & More dubbed versions. Stream or Download now! Rantarō,",
+      "release_year": 1993,
+      "genres": [
+        "Action & Adventure",
+        "Anime Series",
+        "Comedy",
+        "Hindi",
+        "Kids",
+        "Malyalam",
+        "Sony Yay",
+        "Tamil"
+      ],
+      "thumbnail": "https://image.tmdb.org/t/p/w185/raKlXyICQBeTxYavErIRybR6g8d.jpg",
+      "tmdb_id": null,
+      "tvdb_id": null,
+      "languages": [],
+      "total_seasons": 1,
+      "seasons": [
+        {
+          "season_number": 1,
+          "season_poster": null,
+          "episodes": [],
+          "error": "Season AJAX failed after 3 attempts: Season response empty"
+        }
+      ]
+    },
+    {
+      "type": "series",
+      "url": "https://example.com/series/one-punch-man-season-3/",
+      "title": "One-Punch Man Season 3",
+      "description": "Watch One-Punch Man Season 3 online for free in HD online. Available in Hindi, Tamil, Telugu & More dubbed versions. Stream or Download now!",
+      "release_year": 2015,
+      "genres": [
+        "Action & Adventure",
+        "Animation",
+        "Anime Series",
+        "Comedy",
+        "Crunchyroll",
+        "Sci-Fi & Fantasy"
+      ],
+      "thumbnail": "https://image.tmdb.org/t/p/w185/jbYJuxfZMpYDalkiOnBcCv9TaL.jpg",
+      "tmdb_id": null,
+      "tvdb_id": null,
+      "languages": [],
+      "total_seasons": 1,
+      "seasons": [
+        {
+          "season_number": 1,
+          "season_poster": null,
+          "episodes": [],
+          "error": "Season AJAX failed after 3 attempts: Season response empty"
+        }
+      ]
+    },
+    {
+      "type": "series",
+      "url": "https://example.com/series/journeys-the-series/",
+      "title": "Pokémon Journeys: The Series",
+      "description": "Watch Pokémon Journeys: The Series online for free in HD online. Available in Hindi, Tamil, Telugu & More dubbed versions. Stream or Download now!",
+      "release_year": 1997,
+      "genres": [
+        "Action & Adventure",
+        "Animation",
+        "Anime Series",
+        "English",
+        "Hindi",
+        "NetFlix",
+        "Sci-Fi & Fantasy",
+        "Tamil",
+        "Telugu"
+      ],
+      "thumbnail": "https://image.tmdb.org/t/p/w185/hCUoyfXpP3xfcNrjr0EHgJttd9w.jpg",
+      "tmdb_id": null,
+      "tvdb_id": null,
+      "languages": [],
+      "total_seasons": 1,
+      "seasons": [
+        {
+          "season_number": 1,
+          "season_poster": null,
+          "episodes": [],
+          "error": "Season AJAX failed after 3 attempts: Season response empty"
+        }
+      ]
+    },
+    {
+      "type": "series",
+      "url": "https://example.com/series/pokemon-s20-sun-moon/",
+      "title": "Pokémon S20 Sun & Moon",
+      "description": "Watch Pokémon S20 Sun & Moon online for free in HD online. Available in Hindi, Tamil, Telugu & More dubbed versions. Stream or Download now! Join",
+      "release_year": 1997,
+      "genres": [
+        "Action & Adventure",
+        "Animation",
+        "Anime Series",
+        "English",
+        "Hindi",
+        "Hungama",
+        "Sci-Fi & Fantasy",
+        "Tamil",
+        "Telugu"
+      ],
+      "thumbnail": "https://image.tmdb.org/t/p/w185/8LTYpBQ8s8F0yTuV1kkUIAEO4Q.jpg",
+      "tmdb_id": null,
+      "tvdb_id": null,
+      "languages": [],
+      "total_seasons": 1,
+      "seasons": [
+        {
+          "season_number": 1,
+          "season_poster": null,
+          "episodes": [],
+          "error": "Season AJAX failed after 3 attempts: Season response empty"
+        }
+      ]
+    },
+    {
+      "type": "series",
+      "url": "https://example.com/series/pokemon-xy-kalos-quest/",
+      "title": "Pokémon XY Kalos Quest",
+      "description": "Watch Pokémon XY Kalos Quest online for free in HD online. Available in Hindi, Tamil, Telugu & More dubbed versions. Stream or Download now!",
+      "release_year": 1997,
+      "genres": [
+        "Action & Adventure",
+        "Animation",
+        "Anime Series",
+        "Hungama",
+        "Sci-Fi & Fantasy"
+      ],
+      "thumbnail": "https://i.ibb.co/XDc3MK7/image.png",
+      "tmdb_id": null,
+      "tvdb_id": null,
+      "languages": [],
+      "total_seasons": 1,
+      "seasons": [
+        {
+          "season_number": 1,
+          "season_poster": null,
+          "episodes": [],
+          "error": "Season AJAX failed after 3 attempts: Season response empty"
+        }
+      ]
+    },
+    {
+      "type": "series",
+      "url": "https://example.com/series/pokemon-xyz/",
+      "title": "Pokémon XYZ",
+      "description": "Watch Pokémon XYZ online for free in HD online. Available in Hindi, Tamil, Telugu & More dubbed versions. Stream or Download now! Follow Ash,",
+      "release_year": 1997,
+      "genres": [
+        "Action & Adventure",
+        "Animation",
+        "Anime Series",
+        "English",
+        "Hindi",
+        "Hungama",
+        "Sci-Fi & Fantasy",
+        "Tamil",
+        "Telugu"
+      ],
+      "thumbnail": "https://image.tmdb.org/t/p/w185/vAdQpVSmQQhASeKkxupiS8bqaux.jpg",
+      "tmdb_id": null,
+      "tvdb_id": null,
+      "languages": [],
+      "total_seasons": 1,
+      "seasons": [
+        {
+          "season_number": 1,
+          "season_poster": null,
+          "episodes": [],
+          "error": "Season AJAX failed after 3 attempts: Season response empty"
+        }
+      ]
+    },
+    {
+      "type": "series",
+      "url": "https://example.com/series/power-rangers-jungle-fury/",
+      "title": "Power Rangers Jungle Fury",
+      "description": "Watch Power Rangers Jungle Fury online for free in HD online. Available in Hindi, Tamil, Telugu & More dubbed versions. Stream or Download now!",
+      "release_year": 2008,
+      "genres": [
+        "Action & Adventure",
+        "Kids",
+        "Sci-Fi & Fantasy",
+        "Superhero",
+        "Thriller"
+      ],
+      "thumbnail": "https://i.ibb.co/Mf3Gb80/image.png",
+      "tmdb_id": null,
+      "tvdb_id": null,
+      "languages": [],
+      "total_seasons": 1,
+      "seasons": [
+        {
+          "season_number": 1,
+          "season_poster": null,
+          "episodes": [],
+          "error": "Season AJAX failed after 3 attempts: Season response empty"
+        }
+      ]
+    },
+    {
+      "type": "series",
+      "url": "https://example.com/series/power-rangers-lightspeed-rescue/",
+      "title": "Power Rangers Lightspeed Rescue S8",
+      "description": "Watch Power Rangers Lightspeed Rescue S8 online for free in HD online. Available in Hindi, Tamil, Telugu & More dubbed versions. Stream or Download",
+      "release_year": 1993,
+      "genres": [
+        "Action & Adventure",
+        "Family",
+        "Kids",
+        "Martial ART",
+        "Sci-Fi & Fantasy",
+        "Superhero"
+      ],
+      "thumbnail": "https://i.ibb.co/Dth243P/image.png",
+      "tmdb_id": null,
+      "tvdb_id": null,
+      "languages": [],
+      "total_seasons": 1,
+      "seasons": [
+        {
+          "season_number": 1,
+          "season_poster": null,
+          "episodes": [],
+          "error": "Season AJAX failed after 3 attempts: Season response empty"
+        }
+      ]
+    },
+    {
+      "type": "series",
+      "url": "https://example.com/series/power-rangers-lost-galaxy/",
+      "title": "Power Rangers Lost Galaxy S7",
+      "description": "Watch Power Rangers Lost Galaxy S7 online for free in HD online. Available in Hindi, Tamil, Telugu & More dubbed versions. Stream or Download now!",
+      "release_year": 1993,
+      "genres": [
+        "Action & Adventure",
+        "Family",
+        "Kids",
+        "Martial ART",
+        "Sci-Fi & Fantasy",
+        "Superhero",
+        "Thriller"
+      ],
+      "thumbnail": "https://i.ibb.co/M1DXsKr/image.png",
+      "tmdb_id": null,
+      "tvdb_id": null,
+      "languages": [],
+      "total_seasons": 1,
+      "seasons": [
+        {
+          "season_number": 1,
+          "season_poster": null,
+          "episodes": [],
+          "error": "Season AJAX failed after 3 attempts: Season response empty"
+        }
+      ]
+    },
+    {
+      "type": "series",
+      "url": "https://example.com/series/power-rangers-mystic-force/",
+      "title": "Power Rangers Mystic Force",
+      "description": "Watch Power Rangers Mystic Force online for free in HD online. Available in Hindi, Tamil, Telugu & More dubbed versions. Stream or Download now!",
+      "release_year": 1993,
+      "genres": [
+        "Action & Adventure",
+        "Kids",
+        "Martial ART",
+        "Sci-Fi & Fantasy",
+        "Superhero",
+        "Thriller"
+      ],
+      "thumbnail": "https://m.media-amazon.com/images/M/MV5BYzFhNjY5OWEtNWQwYi00Zjk5LWEyNjAtNDliNjFlZjk5MGUwXkEyXkFqcGdeQXVyNzEzNjU1NDg@._V1_.jpg",
+      "tmdb_id": null,
+      "tvdb_id": null,
+      "languages": [],
+      "total_seasons": 1,
+      "seasons": [
+        {
+          "season_number": 1,
+          "season_poster": null,
+          "episodes": [],
+          "error": "Season AJAX failed after 3 attempts: Season response empty"
+        }
+      ]
+    },
+    {
+      "type": "series",
+      "url": "https://example.com/series/power-rangers-space/",
+      "title": "Power Rangers Space S6",
+      "description": "Watch Power Rangers Space S6 online for free in HD online. Available in Hindi, Tamil, Telugu & More dubbed versions. Stream or Download now! The",
+      "release_year": 1993,
+      "genres": [
+        "Action & Adventure",
+        "Kids",
+        "Sci-Fi & Fantasy",
+        "Superhero",
+        "Thriller"
+      ],
+      "thumbnail": "https://i.ibb.co/QkBhD7W/image.png",
+      "tmdb_id": null,
+      "tvdb_id": null,
+      "languages": [],
+      "total_seasons": 1,
+      "seasons": [
+        {
+          "season_number": 1,
+          "season_poster": null,
+          "episodes": [],
+          "error": "Season AJAX failed after 3 attempts: Season response empty"
+        }
+      ]
+    },
+    {
+      "type": "series",
+      "url": "https://example.com/series/power-rangers-time-force/",
+      "title": "Power Rangers Time Force",
+      "description": "Watch Power Rangers Time Force online for free in HD online. Available in Hindi, Tamil, Telugu & More dubbed versions. Stream or Download now! When",
+      "release_year": 1993,
+      "genres": [
+        "Action & Adventure",
+        "Family",
+        "Kids",
+        "Martial ART",
+        "Sci-Fi & Fantasy",
+        "Superhero",
+        "Thriller"
+      ],
+      "thumbnail": "https://i.ibb.co/kQgMHS4/image.png",
+      "tmdb_id": null,
+      "tvdb_id": null,
+      "languages": [],
+      "total_seasons": 1,
+      "seasons": [
+        {
+          "season_number": 1,
+          "season_poster": null,
+          "episodes": [],
+          "error": "Season AJAX failed after 3 attempts: Season response empty"
+        }
+      ]
+    },
+    {
+      "type": "series",
+      "url": "https://example.com/series/power-rangers-turbo/",
+      "title": "Power Rangers Turbo S5",
+      "description": "Watch Power Rangers Turbo S5 online for free in HD online. Available in Hindi, Tamil, Telugu & More dubbed versions. Stream or Download now!",
+      "release_year": 1993,
+      "genres": [
+        "Action & Adventure",
+        "Hindi",
+        "Kids",
+        "Sci-Fi & Fantasy",
+        "Superhero",
+        "Thriller"
+      ],
+      "thumbnail": "https://i.ibb.co/C0JWSXY/image.png",
+      "tmdb_id": null,
+      "tvdb_id": null,
+      "languages": [],
+      "total_seasons": 1,
+      "seasons": [
+        {
+          "season_number": 1,
+          "season_poster": null,
+          "episodes": [],
+          "error": "Season AJAX failed after 3 attempts: Season response empty"
+        }
+      ]
+    },
+    {
+      "type": "series",
+      "url": "https://example.com/series/power-rangers-zeo/",
+      "title": "Power Rangers Zeo S4",
+      "description": "Watch Power Rangers Zeo S4 online for free in HD online. Available in Hindi, Tamil, Telugu & More dubbed versions. Stream or Download now! Tommy,",
+      "release_year": 1993,
+      "genres": [
+        "Action & Adventure",
+        "Hindi",
+        "Kids",
+        "Sci-Fi & Fantasy",
+        "Superhero"
+      ],
+      "thumbnail": "https://i.ibb.co/9VZNmrz/image.png",
+      "tmdb_id": null,
+      "tvdb_id": null,
+      "languages": [],
+      "total_seasons": 1,
+      "seasons": [
+        {
+          "season_number": 1,
+          "season_poster": null,
+          "episodes": [],
+          "error": "Season AJAX failed after 3 attempts: Season response empty"
+        }
+      ]
+    }
+  ]
+}
